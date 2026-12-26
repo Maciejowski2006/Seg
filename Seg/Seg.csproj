@@ -9,6 +9,7 @@
         <Authors>Maciej Chmiel</Authors>
         <Description>Seg is a serializer-agnostic library for typed configuration files. Seg supports NativeAOT and trimming.</Description>
         <PackageProjectUrl>https://github.com/Maciejowski2006/Seg</PackageProjectUrl>
+        <PackageLicenseUrl>https://github.com/Maciejowski2006/Seg/LICENSE.md</PackageLicenseUrl>
         <PackageLicense>https://github.com/Maciejowski2006/Seg/LICENSE.md</PackageLicense>
         <RepositoryUrl>https://github.com/Maciejowski2006/Seg</RepositoryUrl>
         <PackageTags>config</PackageTags>
