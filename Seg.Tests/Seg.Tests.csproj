@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <IsTestProject>true</IsTestProject>
+        <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+        <IsPackable>false</IsPackable>
+        <!-- Skip the optional skill installer, which fails with MSB4086 when Git root metadata is missing. -->
+        <FluentAssertionsSkill>false</FluentAssertionsSkill>
+        <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+        <TomlynIsReflectionEnabledByDefault>false</TomlynIsReflectionEnabledByDefault>
+        <SharpYamlIsReflectionEnabledByDefault>false</SharpYamlIsReflectionEnabledByDefault>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="FluentAssertions" Version="8.12.1" PrivateAssets="all" />
+        <PackageReference Include="xunit.v3" Version="4.0.4" />
+        <ProjectReference Include="..\Seg\Seg.csproj" />
+        <ProjectReference Include="..\Seg.Example\Seg.Example.csproj" />
+    </ItemGroup>
+</Project>

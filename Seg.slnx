@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Seg.Example\Seg.Example.csproj" />
+  <Project Path="Seg.Tests\Seg.Tests.csproj" />
+  <Project Path="Seg\Seg.csproj" />
+</Solution>
